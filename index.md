@@ -1,4 +1,3 @@
-# Resume
 #🎖️ Chittranjan Kumar Garg
 **Chicago, IL | chittranjan.garg@gmail.com**  
 🔗 [Handshake Profile](https://app.joinhandshake.com/profiles/cgarg) | 🐙 [GitHub Portfolio](https://github.com/cgarg5)
