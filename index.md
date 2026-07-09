@@ -1,0 +1,100 @@
+# Chittranjan Kumar Garg
+**Chicago, IL | (464) 927-5872 | chittranjan.garg@gmail.com**  
+[Handshake Profile](https://app.joinhandshake.com/profiles/cgarg) | [GitHub](https://github.com/cgarg5)
+
+---
+
+## Professional Summary
+MS in Artificial Intelligence (AI) student at IIT Chicago with 13+ years of experience designing data-driven secure communication, monitoring, and analysis systems in large-scale operational environments. Retired Lieutenant Colonel from the Indian Armed Forces' Corps of Signals with expertise in ML systems, SDR, network automation, and real-time analytics. Seeking a Fall 2026 /Spring 2027 AI, ML, or DevSecOps Co-op to drive operational scalability and demonstrate long-term organizational fit. CPT eligible; OPT upon graduation.
+
+---
+
+## Skills
+* **Languages & Databases:** Python, SQL, Java  
+* **AI and Data Science:** ML Data Pipelines, Power BI, Excel (Advanced), Supply Chain Analytics  
+* **Cloud & Tools:** AWS (EC2), API Development, GitHub  
+* **Domain Expertise:** Telematics Monitoring, Real-Time Tracking Systems, Cybersecurity  
+* **Soft Skills:** Agile/SCRUM, Technical Leadership, Project Management, Team Player  
+
+---
+
+## Work Experience
+
+### DevSecOps Intern | SupplyBistro (Gusto AI Tech)
+*May 2026 – Jul 2026*
+* Achieved 100% zero-trust pipeline security by migrating code repositories and eliminating plaintext secrets.  
+* Automated GitHub Actions reducing production deployment time by 80% from 15 to less than 3 minutes.  
+
+### Graduate Research Assistant | IIT, Chicago (Industry Partner: InDigital)
+*Oct 2025 – Present*
+* **AI-Driven Signal Emulator:** Developing ML-based SDR signal emulation & bandwidth optimizer system.  
+* **Next-Gen 911 (NG911) Test Bed:** Building NG911 emergency communication testbed to bolster authentication robustness by efficiently configuring CA, SIP UA, Proxy and backbone.  
+
+### Campus Life Ambassador | IIT, Chicago
+*May 2026 – Present*
+* Support front-desk operations, student engagement, and campus events across MTCC and BOG facilities.  
+
+### Indian Armed Forces - Corps of Signals
+*2012 – 2025*  
+*Large-scale telecommunications, network infrastructure and data systems operations*
+
+#### Data Scientist & Automation Lead (Jul 2020 - Jul 2025)
+* **Decision Intelligence:** Designed & deployed data visualization pipelines & dashboards on heterogeneous datasets, improving decision turnaround time 3x via automated anomaly detection.  
+* **Network Automation:** Implemented telematics-based monitoring systems to visualize asset movement across 370 miles in real-time, reducing manual verification by 30%.  
+* **Cybersecurity:** Audited 50+ computers & automated network failure prevention measures.  
+* **AI Integration:** Introduced AI-driven DBMS & IP exchanges, reducing operational errors by 60%.  
+
+#### Network Architect & Global Project Manager (Jun 2016 - Jul 2020)
+* **Global Infrastructure:** Managed $25,000+ budget engineering failsafe networks for 3,000+ users.  
+* **System Integration:** Spearheaded the "Digital Thread" project in Bhutan, integrating remote sites and implementing Motorola-based radio extensions for 100% coverage in previously "grey" zones.  
+* **Security Protocol:** Engineered multi-layered secure data connectivity over cloud-based services, ensuring military-grade architecture for sensitive international communications.  
+* **Event Leadership:** Coordinated an International Mountain Bike Expedition, coordinating logistics and communications for 400+ participants across 37 miles of rugged terrain.  
+
+#### Software Development Engineer & Communications Officer (Jun 2013 - Jun 2016)
+* **Application Development:** Awarded a Gold Medal for developing a secure Android application for encrypted SMS and VoIP communication via SIP servers.  
+* **Digital Transformation:** Pioneered an innovation initiative by developing a mobile application to increase organizational awareness, resulting in a 20% increase in youth engagement within 6 months.  
+* **Resource Management:** Automated inventory and personnel management for 1,000+ entries per attribute, utilizing SQL-based systems to replace manual logging.  
+* **Technical Training:** Appointed as a Lead Instructor; conducted seminars on Cyber Hygiene and Software Development for a workforce of 100+ personnel.  
+
+---
+
+## Education
+
+* **Illinois Institute of Technology**, Chicago, IL  
+  Professional Master of Science in AI | GPA: 3.83 | *Expected May 2027*  
+  *Relevant coursework: Advanced AI, ML, Algorithms, Deep Learning, Natural Language Processing and Big Data Technologies.*  
+* **Jawaharlal Nehru University**, New Delhi, India  
+  Bachelor of Science, Telecommunications and IT | GPA: 3.68 | *Jun 2009 - Jun 2013*  
+
+---
+
+## Academic Projects
+
+* **Google-Kaggle AI Agents (Jun 2026):** Engineered a collaborative multi-agent architecture automating 80% of healthcare compliance workflows, depicting 45% breach risk reduction & $4.7M annual return.  
+* **Privacy-First RAG Chatbot (Feb 2026):** Built an end-to-end RAG system from scratch using FAISS and Ollama, focusing on modular chunking strategies and semantic embeddings.  
+* **Cloud Production: Resume Ranker (AWS EC2) (Jan 2026):** Built and deployed a FastAPI-based resume ranking system with PDF ingestion and vector similarity search.  
+
+---
+
+## Accomplishments
+
+* **Royal Recognition:** Commended by His Majesty, the King of Bhutan, for developing immersive media and real-time digital dashboards for project briefings (Nov 2017).  
+* **Technical Excellence:** Awarded Gold Medal for "Best Technical Project" in the development of secure Android-based encrypted communication (Jun 2013).  
+* **Honor Marshal Nominee:** Illinois Tech Commencement 2026.  
+* **Strategic Selection:** Selected through Service Selection Board in 1st attempt; AIR 422/300,000 (Mar 2007).  
+
+---
+
+## Certifications and Courses
+
+* AWS Certified Cloud Practitioner (*Jul 2026*)  
+* **Indian Institute of Management (IIM), Lucknow:** Advanced Program in Global Operations and Supply Chain Analytics (*Jun 2025*) — *conversant with Agile Principles, SCRUM & CI/CD Practices*  
+* Python Bootcamp, Udemy (*Jan 2023*)  
+
+---
+
+## Professional Affiliations and Service
+
+* Associate Member: IETE (2013)  
+* Volunteer (Oct 2026): IPv6 Migration  
+* Publication (Dec 2025): AI Governance
