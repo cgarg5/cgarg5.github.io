@@ -1,5 +1,5 @@
 # Chittranjan Kumar Garg
-**Chicago, IL | (464) 927-5872 | chittranjan.garg@gmail.com**  
+**Chicago, IL | chittranjan.garg@gmail.com**  
 [Handshake Profile](https://app.joinhandshake.com/profiles/cgarg) | [GitHub](https://github.com/cgarg5)
 
 ---
