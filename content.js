@@ -79,7 +79,7 @@ const SKILLS = [
 // is selected. img = path to a picture you upload into the certs/ folder
 // (e.g. "certs/aws-ccp.png"); leave "" to show a placeholder icon.
 const CERTS = [
-  { t: "AWS Certified Cloud Practitioner", o: "Amazon Web Services", w: "Jul 2026", tier: "major", tags: ["sec", "ai"], img: "" },
+  { t: "AWS Certified Cloud Practitioner", o: "Amazon Web Services", w: "Jul 2026", tier: "major", tags: ["sec", "ai"], img: "aws-cpp.png" },
   { t: "Advanced Program in Global Operations & Supply Chain Analytics", o: "IIM Lucknow", w: "Jun 2025", tier: "major", tags: ["sc"], img: "" },
   { t: "Python Bootcamp", o: "Udemy", w: "Jan 2023", tier: "minor", tags: ["ai"], img: "" },
   { t: "Teaching Assistant onboarding and training cleared", o: "Illinois Institute of Technology", w: "Aug 2026", tier: "minor", tags: ["mentor"], img: "" },
