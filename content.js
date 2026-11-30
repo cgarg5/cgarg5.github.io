@@ -18,7 +18,7 @@ const SITE = {
   linkedin: "https://linkedin.com/in/ckgarg",
   github: "https://github.com/cgarg5",
   about: "I design AI-enabled systems and the operational workflows around them. After 13 years building secure, high-availability communications and data systems, I am now adding graduate-level AI/ML, supply chain analytics and DevSecOps to turn operational data into decisions. I work best as the architect who connects process, data and people.",
-  chatbot: { enabled: true, endpoint: "garg-chat.chittranjan-garg.workers.dev" }  // later: enabled true + your Worker URL
+  chatbot: { enabled: true, endpoint: "https://garg-chat.chittranjan-garg.workers.dev/" }  // later: enabled true + your Worker URL
 };
 
 const STATS = [
