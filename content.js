@@ -12,7 +12,7 @@ const SITE = {
   tagline: "Telecommunications professional with 13+ years of leadership in mission-critical systems. Seeking Co-op / Internship now, Full-Time from May 2027.",
   badges: ["MS in AI, Illinois Tech", "Supply Chain Analytics, IIM Lucknow", "AWS Certified Cloud Practitioner"],
   location: "Chicago, IL",
-  photo: "photo.jpg",                       // e.g. "photo.jpg" after you upload one
+  photo: "photo.jpeg",                       // e.g. "photo.jpg" after you upload one
   resume: "resume.pdf",                      // e.g. "resume.pdf" after you upload one
   email: "chittranjan.garg@gmail.com",
   linkedin: "https://linkedin.com/in/ckgarg",
