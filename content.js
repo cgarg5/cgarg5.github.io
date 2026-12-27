@@ -126,8 +126,8 @@ const SKILLS = [
 // (e.g. "certs/aws-ccp.png"); leave "" to show a placeholder icon.
 const CERTS = [
   { t: "AWS Certified Cloud Practitioner", o: "Amazon Web Services", w: "Jul 2026", tier: "major", tags: ["sec", "ai"], img: "aws-cpp.png" },
-  { t: "Advanced Program in Global Operations & Supply Chain Analytics", o: "IIM Lucknow", w: "Jun 2025", tier: "major", tags: ["sc"], img: "iim.pdf" },
-  { t: "Python Bootcamp", o: "Udemy", w: "Jan 2023", tier: "minor", tags: ["ai"], img: "Python_Udemy.pdf" },
+  { t: "Advanced Program in Global Operations & Supply Chain Analytics", o: "IIM Lucknow", w: "Jun 2025", tier: "major", tags: ["sc"], img: "iim.png" },
+  { t: "Python Bootcamp", o: "Udemy", w: "Jan 2023", tier: "minor", tags: ["ai"], img: "Python_Udemy.png" },
   { t: "Student Volunteer, Pack Expo 2026", o: "Pack Expo", w: "2026", tier: "minor", tags: ["mentor", "sc"], img: "" }
 ];
 
