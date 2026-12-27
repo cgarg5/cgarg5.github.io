@@ -47,11 +47,11 @@ const RESUMES = [
 
 // Insignia strip. img = file in logos/ (e.g. "logos/army.png"); "" shows initials.
 const AFFIL = [
-  { n: "Indian Army", s: "Former Lt Col", i: "IA", img: "" },
-  { n: "Corps of Signals", s: "Indian Army", i: "CS", img: "" },
-  { n: "Illinois Tech", s: "Red Talon", i: "IT", img: "" },
-  { n: "IIM Lucknow", s: "Supply chain analytics", i: "IIM", img: "" },
-  { n: "IETE", s: "Associate Member", i: "IE", img: "" }
+  { n: "Indian Army", s: "Former Lt Col", i: "IA", img: "logos/army.png" },
+  { n: "Corps of Signals", s: "Indian Army", i: "CS", img: "logos/signals.png" },
+  { n: "Illinois Tech", s: "Red Talon", i: "IT", img: "logos/iit.png" },
+  { n: "IIM Lucknow", s: "Supply chain analytics", i: "IIM", img: "logos/iim.png" },
+  { n: "IETE", s: "Associate Member", i: "IE", img: "logos/iete.png" }
 ];
 
 // Highlighted recognition (shown as badge cards). x = small chip like "×2".
