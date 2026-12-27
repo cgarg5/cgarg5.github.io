@@ -63,7 +63,7 @@ const HOBBIES = [
   { e: "📚", t: "Avid reader", d: "Books on leadership, history and technology", img: "" },
   { e: "🏊", t: "Sports", d: "Squash, swimming, soccer, basketball; international marathon participant", img: "" },
   { e: "🥁", t: "Tabla", d: "Performed at the Indian Embassy in Bhutan", img: "" },
-  { e: "💃", t: "Dance", d: "Stage and social dance", img: "" },
+  { e: "🕺🏻", t: "Dance", d: "Stage and social dance", img: "" },
   { e: "🎮", t: "Computer games", d: "Strategy and problem-solving for fun", img: "" }
 ];
 
@@ -128,7 +128,6 @@ const CERTS = [
   { t: "AWS Certified Cloud Practitioner", o: "Amazon Web Services", w: "Jul 2026", tier: "major", tags: ["sec", "ai"], img: "aws-cpp.png" },
   { t: "Advanced Program in Global Operations & Supply Chain Analytics", o: "IIM Lucknow", w: "Jun 2025", tier: "major", tags: ["sc"], img: "" },
   { t: "Python Bootcamp", o: "Udemy", w: "Jan 2023", tier: "minor", tags: ["ai"], img: "" },
-  { t: "Teaching Assistant onboarding and training cleared", o: "Illinois Institute of Technology", w: "Aug 2026", tier: "minor", tags: ["mentor"], img: "" },
   { t: "Student Volunteer, Pack Expo 2026", o: "Pack Expo", w: "2026", tier: "minor", tags: ["mentor", "sc"], img: "" }
 ];
 
