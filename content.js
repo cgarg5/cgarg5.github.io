@@ -2,29 +2,75 @@
 // ALL YOUR CONTENT LIVES HERE. Edit text between the quotes.
 // Remove an item: delete its whole { ... }, line.
 // Add an item: copy one { ... }, line, paste below it, edit.
-// Lens tags: ai = AI/ML, sc = Supply Chain & BI, sec = DevSecOps & Cyber,
-//            tel = Telecom, mentor = Teach, Mentor & Lead.
+// Lens tags: ai, sc, sec, tel. Tag "mentor" = Leadership & Mentoring toggle.
 // ============================================================
 const SITE = {
   name: "Chittranjan Kumar Garg",
+  nick: "CG",
   initials: "CG",
   title: "AI Solutions & Transformation Architect",
-  tagline: "Telecommunications professional with 13+ years of leadership in mission-critical systems. Seeking Co-op / Internship now, Full-Time from May 2027.",
+  veteran: "Former Lieutenant Colonel · Indian Army",
+  pitch: "Military precision, operational leadership and AI-driven thinking for complex technology challenges.",
+  kicker: "13+ years of technology & leadership · AI · Data · Systems transformation",
+  seeking: "Open to co-op / internship now · full-time from May 2027",
   badges: ["MS in AI, Illinois Tech", "Supply Chain Analytics, IIM Lucknow", "AWS Certified Cloud Practitioner"],
   location: "Chicago, IL",
   photo: "photo.jpg",
-  resume: "resume.pdf",
   email: "chittranjan.garg@gmail.com",
   linkedin: "https://linkedin.com/in/ckgarg",
   github: "https://github.com/cgarg5",
   about: "I design AI-enabled systems and the operational workflows around them. After 13 years building secure, high-availability communications and data systems, I am now adding graduate-level AI/ML, supply chain analytics and DevSecOps to turn operational data into decisions. I work best as the architect who connects process, data and people.",
-  chatbot: { enabled: true, endpoint: "https://garg-chat.chittranjan-garg.workers.dev/" }  // later: enabled true + your Worker URL
+  chatbot: {
+    enabled: true,
+    endpoint: "https://garg-chat.chittranjan-garg.workers.dev/",
+    greeting: "Hello! I’m CG’s digital professional assistant. Curious about his journey from military technology leadership to AI and intelligent systems?",
+    starters: [
+      "What are CG’s leadership traits?",
+      "Show me his recent achievements",
+      "Tell me about his latest project",
+      "What is his cyber security experience?",
+      "How does his supply chain background help?",
+      "Why should we hire him?"
+    ]
+  }
 };
+
+// Resume versions: upload PDFs into the resumes/ folder with these names.
+// kw = words that describe the job titles/skills this version fits best.
+const RESUMES = [
+  { k: "general", l: "General professional profile", f: "resumes/generic.pdf", kw: "general generalist professional engineer analyst manager consultant associate" },
+  { k: "ai", l: "AI / ML / AI Solutions Architect", f: "resumes/ai-ml.pdf", kw: "ai ml machine learning deep learning nlp rag llm genai agents python data scientist solutions architect research engineer mlops forward deployed" },
+  { k: "bi", l: "Business Intelligence / Data / Supply Chain", f: "resumes/bi-supply-chain.pdf", kw: "business intelligence bi data analyst analytics supply chain logistics operations inventory procurement planner forecasting power bi sql dashboard reporting transformation" },
+  { k: "tel", l: "Telecommunications / Network Engineering", f: "resumes/telecom.pdf", kw: "telecom telecommunications network networking engineer voip sip satellite radio infrastructure wireless noc systems cloud devops security" },
+  { k: "lead", l: "Technical Leadership / Training / Mentoring", f: "resumes/leadership.pdf", kw: "technical leadership lead training trainer mentoring mentor teaching instructor teaching assistant program project manager management education coach director" }
+];
+
+// Insignia strip. img = file in logos/ (e.g. "logos/army.png"); "" shows initials.
+const AFFIL = [
+  { n: "Indian Army", s: "Former Lt Col", i: "IA", img: "" },
+  { n: "Corps of Signals", s: "Indian Army", i: "CS", img: "" },
+  { n: "Illinois Tech", s: "Red Talon", i: "IT", img: "" },
+  { n: "IIM Lucknow", s: "Supply chain analytics", i: "IIM", img: "" },
+  { n: "IETE", s: "Associate Member", i: "IE", img: "" }
+];
+
+// Highlighted recognition (shown as badge cards). x = small chip like "×2".
+const BADGES = [
+  { t: "Outstanding TA, Coursera MDS", d: "Fall A 2026 and Fall B 2026, consecutive terms", x: "×2", img: "" }
+];
+
+const HOBBIES = [
+  { e: "📚", t: "Avid reader", d: "Books on leadership, history and technology", img: "" },
+  { e: "🏊", t: "Sports", d: "Squash, swimming, soccer, basketball; international marathon participant", img: "" },
+  { e: "🥁", t: "Tabla", d: "Performed at the Indian Embassy in Bhutan", img: "" },
+  { e: "💃", t: "Dance", d: "Stage and social dance", img: "" },
+  { e: "🎮", t: "Computer games", d: "Strategy and problem-solving for fun", img: "" }
+];
 
 const STATS = [
   { n: "13+", l: "years leading technical operations" },
   { n: "80%", l: "faster deployments via CI/CD automation" },
-  { n: "3.83", l: "GPA, MS in Artificial Intelligence" },
+  { n: "3.89", l: "GPA, MS in Artificial Intelligence" },
   { n: "100+", l: "graduate students supported as CA/TA" }
 ];
 
@@ -59,12 +105,12 @@ const EXPERIENCE = [
 ];
 
 const PROJECTS = [
-  { name: "Google-Kaggle AI Agents", sub: "Multi-agent healthcare compliance", when: "Jun 2026", d: "Collaborative multi-agent architecture for healthcare compliance workflows. Project model outputs: 80% workflow automation.", stack: ["Python", "LLM agents"], link: "", code: "" },
-  { name: "Patient CashPay AI Agent", sub: "PayPal AI Hackathon", when: "2026", d: "AI agent that streamlines patient cash-pay payments, built for the Build What’s Next with PayPal and AI hackathon.", stack: ["AI agent", "PayPal"], link: "https://cashpay.vigilaisolutions.com", code: "" },
-  { name: "Privacy-First RAG Chatbot", sub: "Local, grounded Q&A", when: "Feb 2026", d: "End-to-end retrieval pipeline with chunking, embeddings, FAISS and Ollama giving grounded answers in a contained environment.", stack: ["FAISS", "Ollama", "Python"], link: "", code: "" },
-  { name: "Resume Ranker", sub: "Semantic matching on AWS", when: "Jan 2026", d: "FastAPI service that ingests PDFs and ranks resumes against a job description by vector similarity; deployed on AWS EC2.", stack: ["FastAPI", "AWS EC2", "Embeddings"], link: "", code: "" },
-  { name: "SDR Signal Emulator", sub: "IEEE RTC 2026, 3rd Best Poster", when: "Oct 2025 –", d: "ML-based signal emulation and bandwidth optimization with synthetic datasets, classification and anomaly detection.", stack: ["ML", "GNU Radio", "SDR"], link: "", code: "" },
-  { name: "Secure Android Communications", sub: "Gold Medal, 2013", when: "2013", d: "Encrypted SMS and VoIP app over SIP with an Asterisk server; ZRTP/SRTP and AES-256.", stack: ["Android", "Asterisk", "SRTP"], link: "", code: "" }
+  { name: "Google-Kaggle AI Agents", sub: "Multi-agent healthcare compliance", when: "Jun 2026", d: "Collaborative multi-agent architecture for healthcare compliance workflows. Project model outputs: 80% workflow automation.", stack: ["Python", "LLM agents"], tags: ["ai"], link: "", code: "" },
+  { name: "Patient CashPay AI Agent", sub: "PayPal AI Hackathon", when: "2026", d: "AI agent that streamlines patient cash-pay payments, built for the Build What’s Next with PayPal and AI hackathon.", stack: ["AI agent", "PayPal"], tags: ["ai","sc"], link: "https://cashpay.vigilaisolutions.com", code: "" },
+  { name: "Privacy-First RAG Chatbot", sub: "Local, grounded Q&A", when: "Feb 2026", d: "End-to-end retrieval pipeline with chunking, embeddings, FAISS and Ollama giving grounded answers in a contained environment.", stack: ["FAISS", "Ollama", "Python"], tags: ["ai","sec"], link: "", code: "" },
+  { name: "Resume Ranker", sub: "Semantic matching on AWS", when: "Jan 2026", d: "FastAPI service that ingests PDFs and ranks resumes against a job description by vector similarity; deployed on AWS EC2.", stack: ["FastAPI", "AWS EC2", "Embeddings"], tags: ["ai"], link: "", code: "" },
+  { name: "SDR Signal Emulator", sub: "IEEE RTC 2026, 3rd Best Poster", when: "Oct 2025 –", d: "ML-based signal emulation and bandwidth optimization with synthetic datasets, classification and anomaly detection.", stack: ["ML", "GNU Radio", "SDR"], tags: ["ai","tel"], link: "", code: "" },
+  { name: "Secure Android Communications", sub: "Gold Medal, 2013", when: "2013", d: "Encrypted SMS and VoIP app over SIP with an Asterisk server; ZRTP/SRTP and AES-256.", stack: ["Android", "Asterisk", "SRTP"], tags: ["sec","tel"], link: "", code: "" }
 ];
 
 const SKILLS = [
@@ -87,7 +133,7 @@ const CERTS = [
 ];
 
 const EDUCATION = [
-  { t: "Professional M.S. in Artificial Intelligence", o: "Illinois Institute of Technology", w: "Aug 2025 – May 2027 (expected), GPA 3.83" },
+  { t: "Professional M.S. in Artificial Intelligence", o: "Illinois Institute of Technology", w: "Aug 2025 – May 2027 (expected), GPA 3.89" },
   { t: "B.S. Telecommunications and IT", o: "Jawaharlal Nehru University", w: "2009 – 2013, GPA 3.68" }
 ];
 
@@ -99,6 +145,10 @@ const AWARDS = [
 ];
 
 const LENSES = [
-  { k: "all", l: "All" }, { k: "ai", l: "AI / ML" }, { k: "sc", l: "Supply Chain & BI" },
-  { k: "sec", l: "DevSecOps & Cyber" }, { k: "tel", l: "Telecom" }, { k: "mentor", l: "Teach, Mentor & Lead" }
+  { k: "all", l: "All", c: "#7aa8ff", h: "Choose a lens to read my record through one professional identity." },
+  { k: "ai", l: "AI & Intelligent Systems", c: "#A78BFA", h: "Applied AI that turns messy operational data into decisions." },
+  { k: "sc", l: "AI/BI & Supply Chain", c: "#70C7B1", h: "Data, analytics and logistics thinking for supply chains that cannot afford to fail." },
+  { k: "sec", l: "Cyber & DevSecOps", c: "#D6B46C", h: "Security built into pipelines, networks and operations from day one." },
+  { k: "tel", l: "Telecom & Mission-Critical Networks", c: "#78A8FF", h: "Networks designed to stay up when it matters." }
 ];
+// "Leadership & Mentoring" is a cross-cutting toggle (tag: mentor), not a colour.
